@@ -801,3 +801,14 @@
     border-radius: 50%;
   }
 }
+
+
+@media (max-width: 760px), (max-height: 520px) {
+  .bio .split {
+    gap: .65rem;
+    padding-block: 1.2rem;
+    font-size: .95rem;
+    line-height: 1.45;
+  }
+  .bio .split p { margin-bottom: .65rem; }
+}
